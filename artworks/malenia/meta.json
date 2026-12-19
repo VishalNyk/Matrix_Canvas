@@ -1,0 +1,11 @@
+{
+    "title": "Malenia, Blade of Miquella",
+    "author": "Vishal Kumar Nayak",
+    "github": "your-github-username",
+    "entry": "malenia.py",
+    "tags": [
+        "ascii",
+        "elden-ring",
+        "python"
+    ]
+}
